@@ -3,20 +3,20 @@
 http接口
 ------
 ##### get或者post数据：
-> fn=CMSMail
-> args.ars=liyi@ifeng.com,zhouxc3@ifeng.com
-> args.txt=testtest你好测试
-> args.sub=ceshi测试ok
+  fn=CMSMail
+  args.ars=liyi@ifeng.com,zhouxc3@ifeng.com
+  args.txt=testtest你好测试
+  args.sub=ceshi测试ok
 
 #### url地址：
-> http://rtd.ifeng.com/rotdam
+  http://rtd.ifeng.com/rotdam
 
 json接口
 ------
-> http头设置为：content-type application/json
-> url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send
-> 正文内容为json串： {'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi',
-> 'user':'liyi@ifeng.com'}
+  http头设置为：content-type application/json
+  url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send
+  正文内容为json串： {'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi',
+  'user':'liyi@ifeng.com'}
 
 msgpack接口
 -----
