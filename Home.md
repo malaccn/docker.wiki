@@ -3,12 +3,12 @@
 http接口
 ------
 ######get或者post数据：
->fn=CMSMail
+> fn=CMSMail
  args.ars=liyi@ifeng.com,zhouxc3@ifeng.com
  args.txt=testtest你好<br>测试
  args.sub=ceshi测试<br>ok
 ++++++++
->url地址：
+> url地址：
  http://rtd.ifeng.com/rotdam
 
 json接口
