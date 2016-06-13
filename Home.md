@@ -2,7 +2,7 @@
 ======
 http接口
 ------
-######get或者post数据：
+get或者post数据：
 > fn=CMSMail
 > args.ars=liyi@ifeng.com,zhouxc3@ifeng.com
 > args.txt=testtest你好测试
