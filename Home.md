@@ -13,13 +13,14 @@ http接口
 
 json接口
 ------
-http头设置为：content-type application/json
-url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send
-正文内容为json串： {'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi', 'user':'liyi@ifeng.com'}
-*msgpack接口
-http头设置为：content-type application/x-msgpack
-url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send
-以msgpack数据结构map的形式设置post正文{'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi'}
+* http头设置为：content-type application/json
+* url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send
+* 正文内容为json串： {'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi', 'user':'liyi@ifeng.com'}
+msgpack接口
+-----
+* http头设置为：content-type application/x-msgpack
+* url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send
+* 以msgpack数据结构map的形式设置post正文{'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi'}
 
 
 开通邮箱代理发送模式服务
