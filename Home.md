@@ -3,9 +3,9 @@
 http接口
 ------
 ##### get或者post数据：
-  fn=CMSMail
-  args.ars=liyi@ifeng.com,zhouxc3@ifeng.com
-  args.txt=testtest你好测试
+  fn=CMSMail<br>
+  args.ars=liyi@ifeng.com,zhouxc3@ifeng.com<br>
+  args.txt=testtest你好测试<br>
   args.sub=ceshi测试ok
 
 #### url地址：
@@ -20,9 +20,9 @@ json接口
 
 msgpack接口
 -----
-> http头设置为：content-type application/x-msgpack
-> url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send
-> 以msgpack数据结构map的形式设置post正文{'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi'}
+ http头设置为：content-type application/x-msgpack<br>
+ url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send<br>
+ 以msgpack数据结构map的形式设置post正文{'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi'}
 
 
 开通邮箱代理发送模式服务
