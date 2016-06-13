@@ -13,9 +13,9 @@ http接口
 
 json接口
 ------
-* http头设置为：content-type application/json
-* url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send
-* 正文内容为json串： {'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi', 'user':'liyi@ifeng.com'}
+    http头设置为：content-type application/json
+    url地址：http://rtd.ifeng.com/rotdam/mail/v0.0.1/send
+    正文内容为json串： {'ars':'liyi@ifeng.com,zhouxc3@ifeng.com','txt':'testtest','sub':'ceshi', 'user':'liyi@ifeng.com'}
 msgpack接口
 -----
 * http头设置为：content-type application/x-msgpack
